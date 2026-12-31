@@ -87,7 +87,7 @@ This is a static site. It can be deployed with GitHub Pages:
 4. Select `main` and `/ (root)`, then Save.
 5. Wait for GitHub Pages to publish and copy the public URL into this README.
 
-**Live preview:** Add your published GitHub Pages URL here.
+**Live preview:**  https://vinithams19-bit.github.io/Responsive-internship-board/
 
 ## Two-minute walkthrough
 
